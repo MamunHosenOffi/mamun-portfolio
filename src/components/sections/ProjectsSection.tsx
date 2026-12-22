@@ -2,8 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import { projectsData as defaultProjectsData } from "@/data/projects";
-import type { ProjectItem } from "@/types";
-import { ProjectCategory, ProjectItem } from "@/types";
+import { ProjectCategory, type ProjectItem } from "@/types";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import { ProjectModal } from "@/components/projects/ProjectModal";

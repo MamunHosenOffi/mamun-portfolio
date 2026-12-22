@@ -1,0 +1,470 @@
+{
+  "profile": {
+    "name": "Md. Mamun Hosen",
+    "identity": "Future Technology Innovator",
+    "headline": "Exploring Ideas. Engineering Intelligence. Building Tomorrow.",
+    "description": "I'm a Computer Science and Engineering student passionate about Artificial Intelligence, AI Engineering, intelligent automation, Machine Learning research, and Data Science. I enjoy exploring emerging technologies and transforming ideas into meaningful solutions.",
+    "roles": [
+      "AI Engineering Enthusiast",
+      "Intelligent Systems Builder",
+      "AI/ML Research Explorer",
+      "Data Science & Automation"
+    ],
+    "statusBadge": "Currently Exploring: Agentic AI & Intelligent Systems",
+    "location": "[Dhaka, Bangladesh]",
+    "socials": {
+      "github": "https://github.com/MamunHosenOffi",
+      "linkedin": "https://linkedin.com/in/your-profile",
+      "email": "mamunhosen7092@gmail.com"
+    },
+    "about": {
+      "intro": "I am a Computer Science and Engineering (CSE) undergraduate focused on bridging foundational systems engineering with modern Artificial Intelligence. [Edit this paragraph to introduce your personal background and core motivation.]",
+      "academicBackground": "Through my CSE coursework—spanning algorithms, data structures, software engineering, and mathematical foundations—I am building a rigorous engineering base for designing reliable, scalable software and intelligent applications.",
+      "journey": "My journey into technology started with curiosity about how software systems reason, automate repetitive work, and uncover structure in complex data. That curiosity evolved into hands-on exploration across Python, TypeScript, and modern AI tooling.",
+      "aiAndAutomation": "I am particularly energized by AI Engineering and AI Automation: turning capable models into dependable workflows, tool-using agents, and clean developer interfaces that solve real problems.",
+      "researchAndVision": "Long term, I aim to contribute to AI/ML research and intelligent systems engineering—building human-centered technology that is transparent, measurable, and genuinely useful.",
+      "highlights": [
+        {
+          "label": "Discipline",
+          "value": "B.Sc. in Computer Science & Engineering"
+        },
+        {
+          "label": "Primary Focus",
+          "value": "AI Engineering, ML & Intelligent Systems"
+        },
+        {
+          "label": "Current Mode",
+          "value": "Learning, Experimenting & Building"
+        },
+        {
+          "label": "Availability",
+          "value": "[Edit: Open to Research / Internships]"
+        }
+      ]
+    },
+    "exploring": [
+      {
+        "id": "agentic-workflows",
+        "title": "AI Agent Development",
+        "focus": "Tool Use & Orchestration",
+        "description": "Designing structured multi-step agent loops with deterministic guardrails, tool calling, and evaluation harnesses.",
+        "tags": [
+          "Agents",
+          "Tool Calling",
+          "Evaluation"
+        ]
+      },
+      {
+        "id": "ml-foundations",
+        "title": "Advanced Machine Learning",
+        "focus": "Representation & Generalization",
+        "description": "Studying optimization dynamics, neural architectures, and systematic experiment tracking.",
+        "tags": [
+          "Deep Learning",
+          "PyTorch",
+          "Experiments"
+        ]
+      },
+      {
+        "id": "genai-apps",
+        "title": "Generative AI Applications",
+        "focus": "Retrieval & Structured Outputs",
+        "description": "Exploring RAG architectures, schema-constrained generation, and latency-aware inference patterns.",
+        "tags": [
+          "LLMs",
+          "RAG",
+          "Structured JSON"
+        ]
+      },
+      {
+        "id": "intelligent-automation",
+        "title": "Intelligent Automation Workflows",
+        "focus": "API-First Systems",
+        "description": "Connecting APIs, event triggers, and reasoning steps to automate multi-system operational workflows.",
+        "tags": [
+          "Workflows",
+          "APIs",
+          "Automation"
+        ]
+      },
+      {
+        "id": "data-science",
+        "title": "Data Science Methodologies",
+        "focus": "Statistical Rigor",
+        "description": "Practicing exploratory data analysis, hypothesis testing, and clear visual storytelling.",
+        "tags": [
+          "Statistics",
+          "EDA",
+          "Visualization"
+        ]
+      }
+    ],
+    "footerStatement": "Curious by Nature. Driven by Innovation. Building with Intelligence.",
+    "avatarUrl": ""
+  },
+  "interests": [
+    {
+      "id": "ai-engineering",
+      "title": "AI Engineering",
+      "icon": "cpu",
+      "summary": "Architecting production-ready AI systems—combining model APIs, retrieval pipelines, evaluation, and clean software interfaces.",
+      "concepts": [
+        "LLM Systems",
+        "RAG Pipelines",
+        "Prompt & Eval Engineering"
+      ]
+    },
+    {
+      "id": "ai-automation",
+      "title": "AI Automation",
+      "icon": "workflow",
+      "summary": "Designing autonomous and semi-autonomous workflows that connect reasoning models with APIs, data sources, and operational tools.",
+      "concepts": [
+        "AI Agents",
+        "Workflow Orchestration",
+        "API Integration"
+      ]
+    },
+    {
+      "id": "ml-dl",
+      "title": "Machine Learning & Deep Learning",
+      "icon": "brain",
+      "summary": "Understanding how statistical learning and neural architectures extract patterns, generalize, and power intelligent decisions.",
+      "concepts": [
+        "Neural Networks",
+        "Supervised Learning",
+        "Model Training"
+      ]
+    },
+    {
+      "id": "ai-ml-research",
+      "title": "AI/ML Research",
+      "icon": "flask",
+      "summary": "Reading papers, reproducing baselines, and investigating how reasoning, alignment, and agentic systems behave under constraints.",
+      "concepts": [
+        "Literature Review",
+        "Ablation Studies",
+        "Technical Notes"
+      ]
+    },
+    {
+      "id": "data-science",
+      "title": "Data Science",
+      "icon": "bar-chart",
+      "summary": "Transforming raw datasets into clear insights through statistical analysis, feature engineering, and interpretable visualization.",
+      "concepts": [
+        "Exploratory Analysis",
+        "Statistical Modeling",
+        "Data Storytelling"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "programming",
+      "category": "Programming",
+      "items": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "SQL"
+      ]
+    },
+    {
+      "id": "ai-ml",
+      "category": "AI & Machine Learning",
+      "items": [
+        "Machine Learning",
+        "Deep Learning",
+        "Neural Networks",
+        "Generative AI",
+        "Large Language Models"
+      ]
+    },
+    {
+      "id": "ai-automation",
+      "category": "AI Automation",
+      "items": [
+        "Workflow Automation",
+        "AI Agents",
+        "API Integration"
+      ]
+    },
+    {
+      "id": "data-science",
+      "category": "Data Science",
+      "items": [
+        "Data Analysis",
+        "Data Visualization",
+        "Statistical Analysis"
+      ]
+    },
+    {
+      "id": "tools",
+      "category": "Tools & Development",
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Jupyter Notebook"
+      ]
+    },
+    {
+      "id": "active-focus-sync",
+      "category": "Currently Exploring (Synced)",
+      "items": [
+        "Agents",
+        "Tool Calling",
+        "Evaluation",
+        "PyTorch",
+        "Experiments",
+        "LLMs",
+        "RAG",
+        "Structured JSON",
+        "Workflows",
+        "APIs",
+        "Automation",
+        "Statistics",
+        "EDA",
+        "Visualization"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "placeholder-agentic-research-assistant",
+      "name": "[Placeholder] Agentic Research Assistant",
+      "shortDescription": "Modular AI workflow prototype that decomposes technical questions, retrieves structured sources, and synthesizes cited summaries.",
+      "fullDescription": "Replace this placeholder with your real AI/ML project details. Designed to demonstrate an end-to-end AI Engineering architecture featuring structured tool-calling, retrieval validation, and reproducible evaluation logs.",
+      "category": "AI/ML",
+      "technologies": [
+        "Python",
+        "TypeScript",
+        "Large Language Models",
+        "Next.js"
+      ],
+      "status": "Placeholder",
+      "githubUrl": "https://github.com/your-username/placeholder-project-1",
+      "liveUrl": "https://example.com/placeholder-demo-1",
+      "highlights": [
+        "Replace with measured architecture or implementation highlights",
+        "Document input/output schema and evaluation methodology",
+        "Link to your real GitHub repository and live deployment"
+      ],
+      "isPlaceholder": true
+    },
+    {
+      "slug": "placeholder-intelligent-workflow-orchestrator",
+      "name": "[Placeholder] Intelligent Workflow Orchestrator",
+      "shortDescription": "Event-driven automation pipeline connecting webhook triggers, LLM classification, and external API actions with retry safety.",
+      "fullDescription": "Replace this placeholder with your real AI Automation project. Showcases how deterministic API orchestration pairs with lightweight model routing for reliable task automation.",
+      "category": "Automation",
+      "technologies": [
+        "TypeScript",
+        "AI Agents",
+        "API Integration",
+        "Workflow Automation"
+      ],
+      "status": "Placeholder",
+      "githubUrl": "https://github.com/your-username/placeholder-project-2",
+      "liveUrl": "https://example.com/placeholder-demo-2",
+      "highlights": [
+        "Replace with real workflow triggers and API integrations",
+        "Include error-handling and idempotency notes",
+        "Add screenshots or architecture diagram once ready"
+      ],
+      "isPlaceholder": true
+    },
+    {
+      "slug": "placeholder-exploratory-data-benchmark",
+      "name": "[Placeholder] Exploratory Data & Signal Notebook",
+      "shortDescription": "Reproducible data science pipeline for cleaning, statistical hypothesis testing, and interactive visual diagnostics.",
+      "fullDescription": "Replace this placeholder with your real Data Science project. Focuses on transparent data cleaning, statistical rigor, and clear visualization without overclaiming.",
+      "category": "Data Science",
+      "technologies": [
+        "Python",
+        "SQL",
+        "Jupyter Notebook",
+        "Statistical Analysis"
+      ],
+      "status": "Placeholder",
+      "githubUrl": "https://github.com/your-username/placeholder-project-3",
+      "liveUrl": "https://example.com/placeholder-demo-3",
+      "highlights": [
+        "Replace with dataset source and research questions",
+        "Summarize statistical methods and key findings",
+        "Link to reproducible Jupyter Notebook"
+      ],
+      "isPlaceholder": true
+    },
+    {
+      "slug": "placeholder-developer-systems-toolkit",
+      "name": "[Placeholder] Minimalist Systems & API Starter",
+      "shortDescription": "Clean TypeScript and Next.js application architecture demonstrating modular components, strict typing, and accessible UI.",
+      "fullDescription": "Replace this placeholder with your real Software Engineering project. Highlights clean code organization, responsive design, and performance-focused engineering.",
+      "category": "Software Development",
+      "technologies": [
+        "TypeScript",
+        "Next.js",
+        "Tailwind CSS",
+        "Git"
+      ],
+      "status": "Placeholder",
+      "githubUrl": "https://github.com/your-username/placeholder-project-4",
+      "liveUrl": "https://example.com/placeholder-demo-4",
+      "highlights": [
+        "Replace with real system architecture decisions",
+        "Document testing, linting, and CI workflow",
+        "Provide live URL and source repository"
+      ],
+      "isPlaceholder": true
+    }
+  ],
+  "researchThemes": [
+    "Agentic AI",
+    "Large Language Models",
+    "Intelligent Automation",
+    "Deep Learning",
+    "AI-Powered Decision Systems",
+    "Data-Driven Intelligence"
+  ],
+  "researchItems": [
+    {
+      "id": "res-1797969279260",
+      "title": "New Research Note",
+      "type": "Technical Note",
+      "status": "Drafting",
+      "summary": "Summary of the research question or experiment.",
+      "tags": [
+        "AI/ML"
+      ],
+      "venue": "",
+      "paperUrl": "",
+      "codeUrl": ""
+    },
+    {
+      "id": "res-1",
+      "title": "Structured Reasoning & Tool-Use Reliability in Agentic AI",
+      "type": "Interest",
+      "status": "Active Exploration",
+      "summary": "Investigating how constrained schemas, verification steps, and deterministic fallbacks reduce failure modes in multi-step LLM agents.",
+      "tags": [
+        "Agentic AI",
+        "Tool Calling",
+        "Reliability"
+      ],
+      "relatedProjectSlug": "placeholder-agentic-research-assistant"
+    },
+    {
+      "id": "res-2",
+      "title": "Evaluating Small vs. Frontier Models on Domain Workflows",
+      "type": "Experiment",
+      "status": "Placeholder Note",
+      "summary": "[Placeholder] Comparative benchmark template for measuring latency, cost, and accuracy trade-offs across model sizes on structured tasks.",
+      "tags": [
+        "Large Language Models",
+        "Evaluation",
+        "Benchmarks"
+      ]
+    },
+    {
+      "id": "res-3",
+      "title": "Notes on Human-in-the-Loop Decision Support Systems",
+      "type": "Technical Note",
+      "status": "Drafting",
+      "summary": "Synthesizing design principles for AI-powered decision systems where uncertainty estimates and audit trails remain visible to human operators.",
+      "tags": [
+        "Decision Systems",
+        "Data-Driven Intelligence",
+        "Safety"
+      ]
+    },
+    {
+      "id": "res-4",
+      "title": "Publications & Formal Research Outputs",
+      "type": "Publication",
+      "status": "None Published Yet",
+      "summary": "No peer-reviewed publications yet. This slot is reserved for future preprints, conference papers, or undergraduate thesis outputs.",
+      "tags": [
+        "Thesis",
+        "Preprints"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "bsc-cse",
+      "degree": "Bachelor of Science in Computer Science and Engineering",
+      "institution": "[Your University Name]",
+      "period": "[Start Year] – [Expected Graduation Year]",
+      "status": "Undergraduate Student",
+      "coursework": [
+        "Data Structures & Algorithms",
+        "Object-Oriented Programming",
+        "Database Management Systems",
+        "Software Engineering",
+        "Probability & Statistics",
+        "Artificial Intelligence / Machine Learning [Edit as applicable]"
+      ],
+      "academicProjects": [
+        "[Placeholder] Coursework or Capstone Project — add title and brief scope",
+        "[Placeholder] Database or Software Engineering Team Project"
+      ]
+    }
+  ],
+  "blog": [
+    {
+      "slug": "designing-reliable-ai-agent-workflows",
+      "title": "[Placeholder] Designing Reliable AI Agent Workflows from First Principles",
+      "category": "AI Engineering",
+      "publishedAt": "[YYYY-MM-DD]",
+      "readingTime": "5 min read",
+      "excerpt": "Why dependable AI engineering depends less on prompt tricks and more on clear state machines, typed schemas, and observable failure recovery.",
+      "content": [
+        "This is a clearly labeled placeholder article. Replace it with your own technical notes, experiments, and engineering reflections.",
+        "Modern AI Engineering sits at the intersection of probabilistic model outputs and deterministic software systems. When building tool-using agents, the primary challenge is rarely generating fluent text—it is ensuring predictable state transitions.",
+        "A practical starting pattern is separating planning from execution: validate every tool argument against a strict schema, log intermediate observations, and surface clear fallback states whenever an external call fails."
+      ],
+      "seo": {
+        "title": "Designing Reliable AI Agent Workflows | Knowledge Hub",
+        "description": "Notes on building reliable AI engineering workflows with typed schemas and deterministic guardrails."
+      },
+      "isPlaceholder": true
+    },
+    {
+      "slug": "from-eda-to-interpretable-ml-baselines",
+      "title": "[Placeholder] From Exploratory Data Analysis to Interpretable ML Baselines",
+      "category": "Data Science",
+      "publishedAt": "[YYYY-MM-DD]",
+      "readingTime": "4 min read",
+      "excerpt": "A structured checklist for inspecting distributions, preventing data leakage, and establishing honest baselines before reaching for complex models.",
+      "content": [
+        "This is a clearly labeled placeholder article. Update the content array or connect an MDX pipeline as your Knowledge Hub grows.",
+        "Strong data science work begins with skepticism toward your own dataset. Checking missingness patterns, target leakage, and class balance often explains more variance than hyperparameter tuning.",
+        "Starting with a simple, interpretable baseline gives you a concrete benchmark to measure whether deeper architectures genuinely improve generalization."
+      ],
+      "seo": {
+        "title": "From EDA to Interpretable ML Baselines | Knowledge Hub",
+        "description": "Practical methodology for exploratory data analysis and baseline modeling in Data Science."
+      },
+      "isPlaceholder": true
+    },
+    {
+      "slug": "lessons-from-automating-developer-workflows",
+      "title": "[Placeholder] Notes on Intelligent Automation & API-First Thinking",
+      "category": "AI Automation",
+      "publishedAt": "[YYYY-MM-DD]",
+      "readingTime": "4 min read",
+      "excerpt": "How combining lightweight LLM classification with clean REST/webhook integrations eliminates brittle manual handoffs.",
+      "content": [
+        "This is a clearly labeled placeholder article ready for your real automation write-ups.",
+        "Effective AI automation targets narrow, high-friction steps—such as triage, structured extraction, or summarization—while keeping deterministic code in charge of side effects and persistence."
+      ],
+      "seo": {
+        "title": "Intelligent Automation & API-First Thinking | Knowledge Hub",
+        "description": "Reflections on combining LLM reasoning with deterministic APIs for workflow automation."
+      },
+      "isPlaceholder": true
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { isOwnerAuthenticated } from "@/lib/auth";
 import {
   PortfolioBundle,
@@ -6,9 +7,13 @@ import {
   writePortfolioBundle,
 } from "@/lib/portfolio-store";
 
+export const dynamic = "force-dynamic";
+
 export async function GET() {
   const bundle = await readPortfolioBundle();
-  return NextResponse.json(bundle);
+  return NextResponse.json(bundle, {
+    headers: { "Cache-Control": "no-store, max-age=0" },
+  });
 }
 
 export async function PUT(request: Request) {
@@ -20,11 +25,13 @@ export async function PUT(request: Request) {
   try {
     const bundle = (await request.json()) as PortfolioBundle;
     await writePortfolioBundle(bundle);
-    return NextResponse.json({ ok: true, message: "Portfolio updated." });
-  } catch {
-    return NextResponse.json(
-      { ok: false, message: "Failed to persist portfolio data." },
-      { status: 500 }
-    );
+    revalidatePath("/", "layout");
+    revalidatePath("/projects/[slug]", "page");
+    revalidatePath("/blog/[slug]", "page");
+    return NextResponse.json({ ok: true, message: "Portfolio updated live." });
+  } catch (err) {
+    const message =
+      err instanceof Error ? err.message : "Failed to persist portfolio data.";
+    return NextResponse.json({ ok: false, message }, { status: 500 });
   }
 }

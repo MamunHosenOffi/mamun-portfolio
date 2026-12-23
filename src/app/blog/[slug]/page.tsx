@@ -3,12 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { ArrowLeft, Clock } from "lucide-react";
-import { blogArticles } from "@/data/blog";
+import { readPortfolioBundle } from "@/lib/portfolio-store";
 import { Badge } from "@/components/ui/Badge";
 
-export function generateStaticParams() {
-  return blogArticles.map((article) => ({ slug: article.slug }));
-}
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({
   params,
@@ -16,11 +14,12 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const article = blogArticles.find((a) => a.slug === slug);
+  const { blog } = await readPortfolioBundle();
+  const article = blog.find((a) => a.slug === slug);
   if (!article) return { title: "Article Not Found" };
   return {
-    title: article.seo.title,
-    description: article.seo.description,
+    title: article.seo?.title || article.title,
+    description: article.seo?.description || article.excerpt,
   };
 }
 
@@ -30,16 +29,17 @@ export default async function BlogArticlePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const article = blogArticles.find((a) => a.slug === slug);
+  const { blog } = await readPortfolioBundle();
+  const article = blog.find((a) => a.slug === slug);
   if (!article) notFound();
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <Link
         href="/#blog"
-        className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1f2a44] transition-colors hover:text-slate-900 dark:text-[#cbd5e1] dark:hover:text-[#f1f5f9]"
+        className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1f2a44] transition-colors hover:text-[#0b1320] dark:text-[#cbd5e1] dark:hover:text-[#f1f5f9]"
       >
-        <ArrowLeft className="h-3.5 w-3.5" /> Back to Knowledge Hub
+        <ArrowLeft className="h-3.5 w-3.5" /> Back to Blog
       </Link>
 
       <div className="mt-6 flex flex-wrap items-center gap-3">

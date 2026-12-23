@@ -65,6 +65,7 @@ const BLOG_CATEGORIES: Exclude<BlogCategory, "All">[] = [
   "AI Automation",
   "Data Science",
   "Programming",
+  "Software Engineering",
   "Research Insights",
 ];
 
@@ -125,19 +126,12 @@ function syncFocusTagsIntoSkills(bundle: PortfolioBundle): {
     addedCount: newTags.length,
   };
 }
-
 function splitCsv(value: string): string[] {
-  return value
-    .split(",")
-    .map((s) => s.trim())
-    .filter(Boolean);
+  return value.split(",").map((s) => s.replace(/^\s+/, ""));
 }
 
 function splitLines(value: string): string[] {
-  return value
-    .split("\n")
-    .map((s) => s.trim())
-    .filter(Boolean);
+  return value.split("\n");
 }
 
 function slugify(value: string): string {

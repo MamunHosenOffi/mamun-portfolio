@@ -15,6 +15,7 @@ const BLOG_CATEGORIES: BlogCategory[] = [
   "AI Automation",
   "Data Science",
   "Programming",
+  "Software Engineering",
   "Research Insights",
 ];
 

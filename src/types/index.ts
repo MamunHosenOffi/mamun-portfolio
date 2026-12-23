@@ -97,7 +97,8 @@ export type BlogCategory =
   | "AI Automation"
   | "Data Science"
   | "Programming"
-  | "Research Insights";
+  | "Research Insights"
+  | "Software Engineering";
 
 export interface BlogArticle {
   slug: string;

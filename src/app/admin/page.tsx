@@ -658,9 +658,122 @@ export default function AdminPage() {
                 />
               </div>
             </div>
-          </div>
+         
+          <div className="space-y-4 border-t border-[#c7b8a6]/60 pt-6 dark:border-[#334155]">
+              <h2 className="text-sm font-semibold text-[#0b1320] dark:text-[#f1f5f9]">
+                About Section &amp; Profile Snapshot
+              </h2>
+              <div>
+                <label className={labelClass}>About Intro</label>
+                <textarea
+                  rows={3}
+                  value={bundle.profile.about.intro}
+                  onChange={(e) =>
+                    setBundle({
+                      ...bundle,
+                      profile: {
+                        ...bundle.profile,
+                        about: { ...bundle.profile.about, intro: e.target.value },
+                      },
+                    })
+                  }
+                  className={inputClass}
+                />
+              </div>
+              <div>
+                <label className={labelClass}>Academic Background</label>
+                <textarea
+                  rows={3}
+                  value={bundle.profile.about.academicBackground}
+                  onChange={(e) =>
+                    setBundle({
+                      ...bundle,
+                      profile: {
+                        ...bundle.profile,
+                        about: { ...bundle.profile.about, academicBackground: e.target.value },
+                      },
+                    })
+                  }
+                  className={inputClass}
+                />
+              </div>
+              <div>
+                <label className={labelClass}>Journey</label>
+                <textarea
+                  rows={3}
+                  value={bundle.profile.about.journey}
+                  onChange={(e) =>
+                    setBundle({
+                      ...bundle,
+                      profile: {
+                        ...bundle.profile,
+                        about: { ...bundle.profile.about, journey: e.target.value },
+                      },
+                    })
+                  }
+                  className={inputClass}
+                />
+              </div>
+              <div>
+                <label className={labelClass}>AI &amp; Automation</label>
+                <textarea
+                  rows={3}
+                  value={bundle.profile.about.aiAndAutomation}
+                  onChange={(e) =>
+                    setBundle({
+                      ...bundle,
+                      profile: {
+                        ...bundle.profile,
+                        about: { ...bundle.profile.about, aiAndAutomation: e.target.value },
+                      },
+                    })
+                  }
+                  className={inputClass}
+                />
+              </div>
+              <div>
+                <label className={labelClass}>Research &amp; Vision</label>
+                <textarea
+                  rows={3}
+                  value={bundle.profile.about.researchAndVision}
+                  onChange={(e) =>
+                    setBundle({
+                      ...bundle,
+                      profile: {
+                        ...bundle.profile,
+                        about: { ...bundle.profile.about, researchAndVision: e.target.value },
+                      },
+                    })
+                  }
+                  className={inputClass}
+                />
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {bundle.profile.about.highlights.map((h, idx) => (
+                  <div key={idx}>
+                    <label className={labelClass}>{h.label}</label>
+                    <input
+                      value={h.value}
+                      onChange={(e) => {
+                        const next = [...bundle.profile.about.highlights];
+                        next[idx] = { ...h, value: e.target.value };
+                        setBundle({
+                          ...bundle,
+                          profile: {
+                            ...bundle.profile,
+                            about: { ...bundle.profile.about, highlights: next },
+                          },
+                        });
+                      }}
+                      className={inputClass}
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+            </div>
         )}
-
+        
         {tab === "skills" && (
           <div className="space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">

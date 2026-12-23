@@ -74,8 +74,7 @@ export function BlogSection({ blogArticles = defaultBlogArticles }: { blogArticl
           </div>
         ) : (
           <div className="rounded-xl border border-dashed border-slate-300 p-8 text-center text-sm text-[#4c5568] dark:border-[#334155] dark:text-[#cbd5e1]">
-            No articles published in <span className="font-medium">{selectedCategory}</span> yet. Add entries in{" "}
-            <code className="font-mono text-xs">src/data/blog.ts</code>.
+            No articles published in <span className="font-medium">{selectedCategory}</span> yet. Check back soon!
           </div>
         )}
       </div>
